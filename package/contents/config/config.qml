@@ -20,5 +20,9 @@ ConfigModel {
         icon: "preferences-desktop-color"
         source: "configAppearance.qml"
     }
-
+    ConfigCategory {
+        name: i18nc("@title", "Data")
+        icon: "document-export"
+        source: "configExport.qml"
+    }
 }

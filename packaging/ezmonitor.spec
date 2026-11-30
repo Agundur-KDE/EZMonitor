@@ -19,6 +19,9 @@ BuildRequires:  kf6-extra-cmake-modules
 
 
 Requires:       plasma6-workspace
+Requires:       qt6-declarative-imports
+Requires:       qt6-sql-sqlite
+Requires:       plasma5support6
 
 %description
 EZMonitor is a lightweight KDE Plasma 6 widget that queries an APsystems EZ1

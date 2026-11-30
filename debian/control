@@ -12,7 +12,9 @@ Homepage: https://github.com/Agundur-KDE/EZMonitor
 
 Package: ezmonitor
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}
+Depends: ${shlibs:Depends}, ${misc:Depends},
+ qml6-module-qtquick-localstorage, libqt6sql6-sqlite, plasma-workspace,
+ qml6-module-org-kde-plasma-plasma5support
 Description: KDE Plasma 6 panel widget for APsystems EZ1 solar power monitoring
  EZMonitor queries an APsystems EZ1 microinverter's local JSON API and
  shows live solar panel power output and daily yield in the Plasma panel.

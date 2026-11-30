@@ -24,9 +24,24 @@ Developed for the APsystems EZ1 microinverter series, it connects to the
 local JSON API provided by the device and shows:
 - Live panel power (in Watts)
 - Daily yield (in kWh)
-- Updates every 10 seconds
+- Total power and individual panel readings updated every 10 seconds
+- 24-hour power chart with 5-minute averages
 
-No cloud service, no third-party backend – all data stays local.
+The widget stores 5-minute power averages for both panels in a local SQLite
+database, keyed by inverter address and port. The chart shows the latest
+24 hours. Older averages remain in the database across restarts without automatic
+deletion. Recording runs while the widget is active and the inverter is reachable.
+For each local calendar day, the database also keeps the latest positive daily
+yield reported by the inverter. Zero readings and failed requests leave the
+stored daily yield intact. **Data** in the widget settings saves all
+daily yields as a CSV file, with one row per day and inverter. The same page
+can delete the local power history and daily yields after confirmation.
+The SQLite file may retain freed space to reuse for future measurements.
+
+Installations from a `.plasmoid` also need Qt Quick Local Storage and the Qt
+SQLite driver. CSV export also uses Plasma 5 Support. On openSUSE the SQLite dependencies are `qt6-declarative-imports` and
+`qt6-sql-sqlite`. On Debian they are `qml6-module-qtquick-localstorage` and
+`libqt6sql6-sqlite`.
 
 ## Features
 
