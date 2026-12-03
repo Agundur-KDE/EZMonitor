@@ -54,13 +54,13 @@ SQLite driver. CSV export also uses Plasma 5 Support. On openSUSE the SQLite dep
 
 ### Live power and 24-hour history
 
-![EZMonitor showing 672 W total output, both panel readings, daily yield, and a 24-hour power chart](EzMonitor.png)
+![EZMonitor showing 672 W total output, both panel readings, daily yield, and a 24-hour power chart](ezmonitor-power-history.png)
 
 The widget screenshot uses simulated solar readings.
 
 ### Data settings
 
-![EZMonitor Data settings with buttons to export daily yields as CSV and delete local history](EzMonitor_config.png)
+![EZMonitor Data settings with buttons to export daily yields as CSV and delete local history](ezmonitor-data-settings.png)
 
 ## Install
 
