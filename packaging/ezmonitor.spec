@@ -3,7 +3,7 @@
 %endif
 
 Name:           ezmonitor
-Version:        0.1.2
+Version:        0.1.3
 Release:        1%{?dist}
 Summary:        KDE Plasma 6 panel widget for APsystems EZ1 solar power monitoring
 
@@ -14,7 +14,6 @@ URL:            https://github.com/Agundur-KDE/EZMonitor
 BuildRequires:  cmake
 BuildRequires:  gcc-c++
 BuildRequires:  qt6-base-devel
-BuildRequires:  qt6-declarative-devel
 BuildRequires:  kf6-extra-cmake-modules
 
 
@@ -74,6 +73,10 @@ fi
 %{_datadir}/icons/hicolor/scalable/apps/ezmonitor.svg
 
 %changelog
+* Thu Dec 03 2026 Alec <info@agundur.de> - 0.1.3
+- Added a power gauge and local production history with CSV export.
+- Removed the unused Qt Declarative build dependency.
+
 * Wed Jul 08 2026 Alec <info@agundur.de> - 0.1.2
 - Fixed Plasmoid.icon being hardcoded to "weather-clear-symbolic" in
   three places, silently overriding the real app icon added in 0.1.1

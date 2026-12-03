@@ -1,3 +1,9 @@
+ezmonitor (0.1.3-1) unstable; urgency=medium
+
+  * Add a power gauge and local production history with CSV export.
+
+ -- Agundur <info@agundur.de>  Thu, 03 Dec 2026 08:00:00 +0100
+
 ezmonitor (0.1.2-1) unstable; urgency=medium
 
   * Fixed Plasmoid.icon being hardcoded to "weather-clear-symbolic",
