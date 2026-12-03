@@ -20,12 +20,12 @@
 EZMonitor is a lightweight KDE Plasma 6 widget that displays real-time data
 from your solar inverter.
 
-Developed for the APsystems EZ1 microinverter series, it connects to the
-local JSON API provided by the device and shows:
-- Live panel power (in Watts)
-- Daily yield (in kWh)
-- Total power and individual panel readings updated every 10 seconds
-- 24-hour power chart with 5-minute averages
+EZMonitor connects to the local JSON API of an APsystems EZ1 microinverter.
+
+- A live gauge shows total output in watts, with separate readings for both
+  panels. Power readings refresh every 10 seconds.
+- The widget shows today's energy yield in kWh.
+- A 24-hour power chart shows 5-minute averages.
 
 The widget stores 5-minute power averages for both panels in a local SQLite
 database, keyed by inverter address and port. The chart shows the latest
@@ -33,9 +33,9 @@ database, keyed by inverter address and port. The chart shows the latest
 deletion. Recording runs while the widget is active and the inverter is reachable.
 For each local calendar day, the database also keeps the latest positive daily
 yield reported by the inverter. Zero readings and failed requests leave the
-stored daily yield intact. **Data** in the widget settings saves all
-daily yields as a CSV file, with one row per day and inverter. The same page
-can delete the local power history and daily yields after confirmation.
+stored daily yield intact. In the widget settings, open **Data** to export
+daily yields to CSV, with one row per day and inverter. You can also clear the
+local power history and daily yields there after confirmation.
 The SQLite file may retain freed space to reuse for future measurements.
 
 Installations from a `.plasmoid` also need Qt Quick Local Storage and the Qt
@@ -50,9 +50,17 @@ SQLite driver. CSV export also uses Plasma 5 Support. On openSUSE the SQLite dep
 - Uses standard HTTP API (see: [APsystems EZ1 API Manual](https://forum.iobroker.net/assets/uploads/files/1701255814508-apsystems-ez1-local-api-user-manual.pdf))
 - Clean UI for live monitoring
 
-## Visuals
+## Screenshots
 
-![EZMonitor showing solar panel power output](EzMonitor.png)
+### Live power and 24-hour history
+
+![EZMonitor showing 672 W total output, both panel readings, daily yield, and a 24-hour power chart](EzMonitor.png)
+
+The widget screenshot uses simulated solar readings.
+
+### Data settings
+
+![EZMonitor Data settings with buttons to export daily yields as CSV and delete local history](EzMonitor_config.png)
 
 ## Install
 
